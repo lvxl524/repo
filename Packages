@@ -16,6 +16,24 @@ SHA1: 0d3bae08a3d9b5f513e194124fdfc45438385d2b
 SHA256: d74a79f75baae62cf7514a781c9884e5c980c2b5187ca30da3319315710d03be
 SHA512: dc07a8731dd27cc6ac517a61c0ead3dbba8a72a880a5b656d0ab4e33d70cc90e6db328bf7d977c46a132de6cbc9860e709bad1003a9840d903f6775563161141
 
+Package: com.bvn.niceios.rl
+Name: NiceIOS VIP
+Description: 离线授权nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Maintainer: BVN
+Author: BVN
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Installed-Size: 240
+Filename: debs/com.bvn.niceios.rl_1.0.0_iphoneos-arm64.deb
+Size: 31628
+MD5sum: ca2cf489ccfe6dad6b3d549e86ab2b54
+SHA1: fa6f3c98694b3e81bae1168a5a6c1ec601227ee6
+SHA256: d8af97af0ba3a22ebeacd07ca9ab7339e0324b809b131aae2993b384707c88f9
+SHA512: 8776d6e34887198c3227a8028110dff5eec6f9897c586047aa99ac488f0ffdf65dd1b2972189b32925f3c31265c789443168237a234c21c92ddc25e982d93a75
+
 Package: com.hang.squidgesturepro-ios17fix
 Name: 乌贼手势 iOS 17 补丁
 Description: 修复SquidGesturePro在iOS17状态栏不生效与启动快捷指令时导致的安全模式。 不生效就把手势内总开关跟小开关重新开启一下，有问题请卸载。
