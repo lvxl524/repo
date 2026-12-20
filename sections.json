@@ -3,10 +3,42 @@
     {
       "name": "汉化补丁",
       "orig": "",
-      "pkgs": ["com.johndie.triggr.zhpatch"]
+      "pkgs": [
+        "com.johndie.triggr.zhpatch"
+      ]
     },
     {
       "name": "微信插件",
+      "orig": "",
+      "pkgs": []
+    },
+    {
+      "name": "Applications",
+      "orig": "Applications",
+      "pkgs": []
+    },
+    {
+      "name": "Tweaks",
+      "orig": "Tweaks",
+      "pkgs": []
+    },
+    {
+      "name": "Utilities",
+      "orig": "Utilities",
+      "pkgs": []
+    },
+    {
+      "name": "系统增强",
+      "orig": "系统增强",
+      "pkgs": []
+    },
+    {
+      "name": "插件",
+      "orig": "",
+      "pkgs": []
+    },
+    {
+      "name": "越狱应用",
       "orig": "",
       "pkgs": []
     }
