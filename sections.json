@@ -10,7 +10,9 @@
     {
       "name": "微信插件",
       "orig": "",
-      "pkgs": []
+      "pkgs": [
+        "com.shtm.xos"
+      ]
     },
     {
       "name": "Applications",
@@ -30,7 +32,10 @@
     {
       "name": "系统增强",
       "orig": "系统增强",
-      "pkgs": []
+      "pkgs": [
+        "xyz.cypwn.myrtle",
+        "xyz.cypwn.panoramicview"
+      ]
     },
     {
       "name": "插件",
@@ -40,7 +45,10 @@
     {
       "name": "越狱应用",
       "orig": "",
-      "pkgs": []
+      "pkgs": [
+        "xyz.cypwn.aemulo",
+        "xyz.cypwn.trapp"
+      ]
     }
   ]
 }
