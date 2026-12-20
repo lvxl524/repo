@@ -283,6 +283,26 @@ SHA1: ba6324fda7d3f702e8267496c6b6c8c7c4f492b2
 SHA256: 1c0d6c6998cafab2265b9a9af17dcbb6738d3e5eb2d616d7dc21c814daadb743
 SHA512: 38b3f072e8cf3c6917d54f66b68a4ca4bf1e4253511b7209a79450122ff231a2a65a02ef137b70e9b90f0aaa792883bbf6467fa3e6a71870f1c54a0260e80c9d
 
+Package: xyz.cypwn.aemulo
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/3749
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3749
+Icon: https://repo.cypwn.xyz/packages/Aemulo-Rootless/icon.png
+Version: 1.2.5k
+Name: Aemulo
+Description: NFC Frickery
+Author: Amy While
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Conflicts: com.amywhile.aemulotrial, com.amywhile.aemulo
+Architecture: iphoneos-arm64
+Filename: debs/xyz.cypwn.aemulo_1.2.5k_iphoneos-arm64.deb
+Size: 807364
+MD5sum: 05f48320b62ce85594481924a5355a9d
+SHA1: 414655a28e65f96d38ab5ba6804ad028ec27823b
+SHA256: 841174ecc5469f6e94ff2a38708de0065d14f0f4bbad5506d34c62768cf3a3e6
+SHA512: 4c5f467dd45885b94c8689cb2ed3dee0f9b0ede8fe5b4d1e6714f3b32d5be5e6a9aab3003a9c07046bd4804c783c8001069b5695fe6d2b60bc755fd1bb1f551b
+
 Package: xyz.cypwn.trapp
 Maintainer: CyPwn
 Depiction: https://repo.cypwn.xyz/depiction/3779
