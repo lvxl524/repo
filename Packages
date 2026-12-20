@@ -282,3 +282,23 @@ MD5sum: 8873db32acc0ffc386269c2e258f2aa3
 SHA1: ba6324fda7d3f702e8267496c6b6c8c7c4f492b2
 SHA256: 1c0d6c6998cafab2265b9a9af17dcbb6738d3e5eb2d616d7dc21c814daadb743
 SHA512: 38b3f072e8cf3c6917d54f66b68a4ca4bf1e4253511b7209a79450122ff231a2a65a02ef137b70e9b90f0aaa792883bbf6467fa3e6a71870f1c54a0260e80c9d
+
+Package: xyz.cypwn.trapp
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/3779
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3779
+Icon: https://repo.cypwn.xyz/packages/TrollRecorderJB-Rootless/icon.png
+Version: 4.8.2-3712k
+Name: TrollRecorder JB
+Description: Record your phone calls like never before.
+Author: Lessica
+Section: Applications
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Conflicts: wiki.qaq.trapp.jb
+Architecture: iphoneos-arm64
+Filename: debs/xyz.cypwn.trapp_4.8.2-3712k_iphoneos-arm64.deb
+Size: 23376990
+MD5sum: 9e4852f6274d3adb56ae1698525a0690
+SHA1: 59529ca3377b9b1de2895dfe1f906bc02b0a1981
+SHA256: a5ae48f611ec653f6a633356c9aebf56ab60c9ab950737d16a7ce53c5a2574d1
+SHA512: 4cebf8b62648825a47b8c15ec1b6e609b971ee403e4467b6f35d0a6b48ab54e2eaf2fdcf2609fcc2602fb7abb4776ba2b9d89853d0931c121079285586374674
