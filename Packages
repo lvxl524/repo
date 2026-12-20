@@ -303,6 +303,26 @@ SHA1: 414655a28e65f96d38ab5ba6804ad028ec27823b
 SHA256: 841174ecc5469f6e94ff2a38708de0065d14f0f4bbad5506d34c62768cf3a3e6
 SHA512: 4c5f467dd45885b94c8689cb2ed3dee0f9b0ede8fe5b4d1e6714f3b32d5be5e6a9aab3003a9c07046bd4804c783c8001069b5695fe6d2b60bc755fd1bb1f551b
 
+Package: xyz.cypwn.myrtle
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/3694
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3694
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
+Version: 1.5.2k
+Name: Myrtle
+Description: Ultimate control over your device through multitasking.
+Author: mafu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Architecture: iphoneos-arm64
+Filename: debs/xyz.cypwn.myrtle_1.5.2k_iphoneos-arm64.deb
+Size: 8014178
+MD5sum: b01dbdbf2f3502353182fb7914d5da58
+SHA1: 282dcf4a93654d43cb8f192bebd1bef3b099f694
+SHA256: fbeada6cf7d870d847bb36ade350ceae567a40ec9c8ac8b62808a8289ff4a22c
+SHA512: 1b2c91e9ed7b4d07e8aa8ea7c86770523866507046aa9f803fc33f2fb54043a2c4e993f3e49697a3c1969e9513b1950e876c18d1674bb51a800d09cd5dae2dd4
+
 Package: xyz.cypwn.panoramicview
 Maintainer: CyPwn
 Depiction: https://repo.cypwn.xyz/depiction/3778
